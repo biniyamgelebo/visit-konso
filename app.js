@@ -541,8 +541,13 @@ function showPhoto(button) {
   if (viewerIndex < 0) return;
   lastPhotoTrigger = button;
   renderViewerPhoto();
-  if (typeof photoViewer.showModal === "function") photoViewer.showModal();
-  document.querySelector(".photo-viewer-close")?.focus();
+  if (typeof photoViewer.showModal === "function") {
+    photoViewer.showModal();
+    document.querySelector(".photo-viewer-close")?.focus();
+  } else {
+    /* Browsers without <dialog> support still get the full-size photo. */
+    window.open(viewerImage.src, "_blank", "noopener");
+  }
 }
 
 function stepPhoto(direction) {
