@@ -3056,6 +3056,11 @@ html[data-theme="light"] :is(a, button, summary):focus-visible,
 html[data-theme="dark"] :is(a, button, summary):focus-visible { outline-color: var(--link-blue-deep); }
 html[data-theme="light"] :is(a, button, summary):hover,
 html[data-theme="dark"] :is(a, button, summary):hover { color: var(--link-blue-bright); }
+/* Arrows sit on dark photo cards, so keep the original white/gold treatment. */
+html[data-theme="light"] .place-entry > a,
+html[data-theme="dark"] .place-entry > a { color: #fff !important; }
+html[data-theme="light"] .place-entry > a:hover,
+html[data-theme="dark"] .place-entry > a:hover { color: #2b1c08 !important; }
 html[data-theme="light"] .site-nav > a:hover,
 html[data-theme="light"] .site-nav > a:focus-visible,
 html[data-theme="light"] .site-nav > a.is-current,
