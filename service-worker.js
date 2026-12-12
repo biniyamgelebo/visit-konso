@@ -1,4 +1,4 @@
-const CACHE_NAME = "visit-konso-v44";
+const CACHE_NAME = "visit-konso-v45";
 const APP_SHELL = [
   "./",
   "./index.html",
