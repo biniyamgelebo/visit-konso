@@ -107,5 +107,6 @@ document.addEventListener("click", (event) => {
 const menuQuery = window.matchMedia("(max-width: 1300px)");
 menuQuery.addEventListener?.("change", () => { if (!menuQuery.matches) setMenuOpen(false); });
 
-setTheme(readPreference("konso-theme", "dark"));
+const systemPrefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
+setTheme(readPreference("konso-theme", systemPrefersDark ? "dark" : "light"));
 setLanguage(readPreference("konso-language", "en"));

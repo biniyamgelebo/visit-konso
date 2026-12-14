@@ -3699,3 +3699,56 @@ body.nav-open { overflow: hidden; }
   .photo-viewer img.is-swapping { animation: none; }
   .planner-status.is-loading::before { animation: none; }
 }
+/* ==========================================================================
+   HCI POLISH PASS
+   Measured refinements: visible focus, comfortable touch targets, collision-
+   free hero on short screens and support for user display preferences.
+   ========================================================================== */
+
+/* 1. One high-contrast focus ring in both themes (WCAG 1.4.11 / 2.4.7). */
+html[data-theme] :is(a, button, select, summary, input, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--link-blue-bright) !important;
+  outline-offset: 3px !important;
+}
+html[data-theme="light"] :is(a, button, select, summary, input, textarea, [tabindex]):focus-visible {
+  outline-color: var(--link-blue) !important;
+}
+
+/* 2. Touch targets on coarse pointers (WCAG 2.5.8, Fitts's law). */
+:is(a, button, select, summary, label) { touch-action: manipulation; }
+@media (pointer: coarse) {
+  .stay-links a, #people-profile-sources a, .visit-source { display: inline-flex; align-items: center; min-height: 40px; }
+  .text-link { min-height: 40px; }
+  .story-tab { min-height: 44px; }
+}
+
+/* 3. Short screens (landscape phones): stop the facts strip covering the copy. */
+@media (max-height: 620px) {
+  .hero { padding-top: 92px; padding-bottom: 64px; }
+  .hero h1 { font-size: clamp(26px, 4.6vw, 44px); margin-bottom: 12px; }
+  .hero-copy > .eyebrow { margin-bottom: 12px; }
+  .hero-intro { display: none; }
+  .hero-facts, .hero-dots { display: none; }
+  .hero-actions > .text-link, .ghost-link { padding: 10px 18px; font-size: 12px; }
+}
+
+/* 4. Where the stacked facts strip would collide with the dots, drop the dots. */
+@media (min-width: 421px) and (max-width: 800px) {
+  .hero-dots { display: none; }
+}
+
+/* 5. A tighter facts strip on tablets. */
+@media (max-width: 800px) {
+  .hero-facts li { padding: 8px 14px; gap: 12px; }
+  .hero-facts strong { font-size: 20px; }
+  .hero-facts span { font-size: 10px; }
+}
+
+/* 6. Respect the reader's contrast preference. */
+@media (prefers-contrast: more) {
+  :root { --line: rgb(244 233 212 / 36%); }
+  html[data-theme="light"] { --line: #8a7a5e; }
+}
+
+/* 7. No layout shift when overlays lock the page scroll. */
+html { scrollbar-gutter: stable; }

@@ -717,5 +717,6 @@ const menuQuery = window.matchMedia("(max-width: 1300px)");
 menuQuery.addEventListener?.("change", () => { if (!menuQuery.matches) setMenuOpen(false); });
 
 document.querySelectorAll(".photo-card img").forEach((image) => { image.dataset.englishAlt = image.alt; });
-setTheme(readPreference("konso-theme", "light"));
+const systemPrefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
+setTheme(readPreference("konso-theme", systemPrefersDark ? "dark" : "light"));
 setLanguage(readPreference("konso-language", "en"));
