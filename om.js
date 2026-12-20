@@ -87,7 +87,7 @@
       om: ["Gandoonni mana jireenyaa malee mooziyeemii banaa miti.", "Yoo hin afeerramin iddoo dhuunfaa yookaan kan sirna keessa hin seenin.", "Qajeelchota, ogeeyyii harkaa fi daldala xixiqqaa naannoo kallattiin deeggari.", "Qajeelfama naannoo hordofi; meeshaalee dhaalaa hin tuqin yookaan hin sochoosin.", "Namoota, manneen yookaan sirna suuraa kaasuun dura eeyyama gaafadhu."]
     }],
     [".place-entry h3", { om: [null, null, null, null, "Paleetaawwan", "Tarrisiiwwan fi bishaan", "Bosonaa, iddoowwan sirnaa fi yaadannoo", null] }],
-    [".heritage-top > p", { am: "ዩኔስኮ በኮንሶ ደረቅ-ድንጋይ በረንዶች፣ በተመሸጉ ሰፈሮችና እነርሱን ለመጠበቅ ማህበረሰቡ በሚጠቀምበት እውቀት መካከል ያለውን ግንኙነት ይገነዘባል።", om: "UNESCOn hariiroo tarrisii dhagaa gogaa, qubsumaawwan cimsamaa fi beekumsa hawaasni tarrisiiwwan kana eeguuf itti fayyadamu ni hubata." }],
+    [".heritage-top > p", { am: "ዩኔስኮ በኮንሶ ደረቅ-ድንጋይ እርከኖች፣ በተመሸጉ ሰፈሮችና እነርሱን ለመጠበቅ ማህበረሰቡ በሚጠቀምበት እውቀት መካከል ያለውን ግንኙነት ይገነዘባል።", om: "UNESCOn hariiroo tarrisii dhagaa gogaa, qubsumaawwan cimsamaa fi beekumsa hawaasni tarrisiiwwan kana eeguuf itti fayyadamu ni hubata." }],
     [".contact-heading .eyebrow", { am: "የጎብኚዎች መረጃ", om: "ODEEFFANNOO DAAWATTOOTAA" }],
     ["#contact-title", { am: "የመንደር ጉብኝት <em>ዝግጅት።</em>", om: "Qophii daawwannaa <em>gandootaa.</em>" }, 1],
     [".contact-card h3", { am: "የኮንሶ የቱሪስት መረጃ ማዕከል", om: "Wiirtuu Odeeffannoo Turistii Konsoo" }],
