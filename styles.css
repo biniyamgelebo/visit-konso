@@ -3763,3 +3763,18 @@ html[data-theme="light"] { --clay: #9a5824; }
 @media (prefers-reduced-transparency: reduce) {
   *, *::before, *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 }
+
+/* Device performance: keep the modern glass look without scroll-time cost.
+   - The fixed noise layer no longer blends every frame while scrolling.
+   - Full-page fixed gradients scroll normally on touch/small screens.
+   - The floating header and mobile menu use a smaller blur radius, which is
+     visually identical at their size but much cheaper on low-end GPUs. */
+html[data-theme] body::before { mix-blend-mode: normal; }
+@media (max-width: 900px), (hover: none) {
+  html[data-theme] body { background-attachment: scroll; }
+  .immersive { background-attachment: scroll; }
+}
+@media (max-width: 700px) {
+  html[data-theme] .site-header { -webkit-backdrop-filter: blur(14px) saturate(150%); backdrop-filter: blur(14px) saturate(150%); }
+  html[data-theme] .site-nav.is-open { -webkit-backdrop-filter: blur(16px) saturate(150%); backdrop-filter: blur(16px) saturate(150%); }
+}
