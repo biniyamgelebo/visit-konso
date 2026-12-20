@@ -447,7 +447,7 @@ html[data-theme="dark"] .photo-card { background: #38493d; }
 /* 2026 refinement: clearer hierarchy, richer surfaces and accessible motion. */
 :root { scroll-padding-top: 92px; }
 html { scroll-behavior: smooth; }
-.site-header { position: sticky; top: 0; z-index: 20; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); background: color-mix(in srgb, var(--paper) 90%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--line) 72%, transparent); }
+.site-header { position: sticky; top: 0; z-index: 20; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); background: var(--paper); background: color-mix(in srgb, var(--paper) 90%, transparent); border-bottom: 1px solid var(--line); border-bottom: 1px solid color-mix(in srgb, var(--line) 72%, transparent); }
 .wordmark-mark { box-shadow: 0 5px 18px rgb(39 61 48 / 13%); }
 .site-nav a, .header-tools select, .theme-toggle { transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease; }
 .nav-cta, .visit-button { border-radius: 2px; }
@@ -457,7 +457,7 @@ html { scroll-behavior: smooth; }
 .hero-image:hover > img, .about-hero-image:hover img { transform: scale(1.025); }
 .section-heading h2, .places-heading h2, .culture-intro h2, .photo-heading h2, .story-content h2, .visit-grid h2 { letter-spacing: -.035em; }
 .place-entry { transition: padding .2s ease, background .2s ease; }
-.place-entry:hover { padding-right: 12px; padding-left: 12px; background: color-mix(in srgb, var(--paper) 65%, transparent); }
+.place-entry:hover { padding-right: 12px; padding-left: 12px; background: var(--paper); background: color-mix(in srgb, var(--paper) 65%, transparent); }
 .people-profile { border-radius: 5px; box-shadow: 0 18px 50px rgb(40 54 43 / 5%); }
 .people-profile-grid article { padding: 20px 16px 18px 0; }
 .people-profile-grid h4 { color: var(--green); }
