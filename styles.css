@@ -3755,3 +3755,11 @@ html { scrollbar-gutter: stable; }
 
 /* Slow-network polish: offscreen gallery cards skip rendering (min-height keeps the layout stable). */
 .photo-card { content-visibility: auto; contain-intrinsic-size: auto 400px; }
+
+/* Interface polish across devices: readable accent in the light theme
+   (clay on paper was 4.41:1, just under WCAG AA) and respect for the
+   reduced-transparency preference on glass surfaces. */
+html[data-theme="light"] { --clay: #9a5824; }
+@media (prefers-reduced-transparency: reduce) {
+  *, *::before, *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+}
