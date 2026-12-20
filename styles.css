@@ -3752,3 +3752,6 @@ html[data-theme="light"] :is(a, button, select, summary, input, textarea, [tabin
 
 /* 7. No layout shift when overlays lock the page scroll. */
 html { scrollbar-gutter: stable; }
+
+/* Slow-network polish: offscreen gallery cards skip rendering (min-height keeps the layout stable). */
+.photo-card { content-visibility: auto; contain-intrinsic-size: auto 400px; }
